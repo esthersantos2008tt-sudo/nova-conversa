@@ -1,0 +1,9 @@
+mastro-construcao/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── img/
+│   └── (placeholder para imagens)
+└── README.md
